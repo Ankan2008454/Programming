@@ -1,4 +1,4 @@
-void dfs(int node,vector<int>&adjLs,int vis[V])
+n  void dfs(int node,vector<int>&adjLs,int vis[V])
 {
     vis[node]=1;
     for(auto it:adjLs[node])

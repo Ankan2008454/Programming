@@ -11,6 +11,7 @@ int main()
         cin>>u>>v;
         adj[u].push_back(v);
         adj[v].push_back(u);
+        ////if directed second is not req
     }
     return 0;
 }
