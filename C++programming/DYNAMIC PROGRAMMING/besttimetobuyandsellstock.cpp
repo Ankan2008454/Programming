@@ -11,4 +11,3 @@ int besttime(vector<int>&prices)
         mini=min(mini,price[i]);
     }
     return maxprofit;
-}
